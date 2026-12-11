@@ -8,7 +8,7 @@
 
 Enter your money for the month. Daily Limit splits it into a limit for each day and re-plans when you overspend.
 
-### [Open the app](https://YOUR-USERNAME.github.io/daily-limit/)
+### [Open the app](https://Vishnukk10.github.io/Daily-limit/)
 
 ![Version](https://img.shields.io/badge/version-3.2.0-2fd0a8)
 ![PWA](https://img.shields.io/badge/PWA-installable-d3ad55)
