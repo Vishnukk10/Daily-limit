@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>Daily Limit</title>
+  <meta name="theme-color" content="#141518">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Daily Limit">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="intro" aria-hidden="true">
+    <svg class="logo" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="intro-gold" gradientUnits="userSpaceOnUse" x1="18" y1="18" x2="82" y2="82"><stop stop-color="#f6e19c"/><stop offset=".45" stop-color="#d3ad55"/><stop offset="1" stop-color="#2fd0a8"/></linearGradient></defs><circle cx="50" cy="50" r="33" fill="none" stroke="#ffffff1c" stroke-width="7"/><circle class="arc" cx="50" cy="50" r="33" fill="none" stroke="url(#intro-gold)" stroke-width="7" stroke-linecap="round" pathLength="100" stroke-dasharray="78 100" transform="rotate(-90 50 50)"/><circle class="spot" cx="17.6" cy="43.8" r="5.2" fill="#fff"/><path class="rupee" d="M39 35H62M39 44.500H62M39 35h7c12.500 0 12.500 19 0 19h-6l17 15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <strong>Daily Limit</strong>
+    <span>Know what you can spend today</span>
+  </div>
+  <div id="app">
+    <main id="setup" hidden></main>
+    <div id="pager" hidden>
+      <section class="pane" id="pane-home" aria-label="Home"></section>
+      <section class="pane" id="pane-insights" aria-label="Insights"></section>
+      <section class="pane" id="pane-cards" aria-label="Cards"></section>
+      <section class="pane" id="pane-friends" aria-label="Friends"></section>
+    </div>
+    <nav id="tabbar" hidden aria-label="Main">
+      <i aria-hidden="true"></i>
+      <button data-tab="0" aria-label="Home"><svg class="i" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v7.500a1.500 1.500 0 0 1-1.500 1.500H15v-5.500H9V20H5.500A1.500 1.500 0 0 1 4 18.500Z"/></svg><span>Home</span></button>
+      <button data-tab="1" aria-label="Insights"><svg class="i" viewBox="0 0 24 24"><path d="M5 20v-7M12 20V4M19 20v-10"/></svg><span>Insights</span></button>
+      <button data-tab="2" aria-label="Cards"><svg class="i" viewBox="0 0 24 24"><rect x="3.500" y="5.500" width="17" height="13" rx="3"/><path d="M3.500 10h17M7 15h3"/></svg><span>Cards</span></button>
+      <button data-tab="3" aria-label="Friends"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5"/><path d="M3 19.5c.5-3.5 3-5.5 6-5.5s5.5 2 6 5.5M15.5 5.5a3.5 3.5 0 0 1 0 6.5M17 14.5c2.3.6 3.7 2.3 4 5"/></svg><span>Friends</span></button>
+    </nav>
+  </div>
+  <dialog id="sheet" aria-label="Details"></dialog>
+  <div id="toast" role="status"></div>
+  <noscript>This app needs JavaScript.</noscript>
+  <script src="js/open-help.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
