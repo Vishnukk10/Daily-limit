@@ -105,5 +105,3 @@ Your entries are saved only in your browser on your device. Clearing site data o
 ## Developer
 
 **Vishnu K K** · BTech Computer Science (Data Science)
-
-Built with help from AI (Claude).
